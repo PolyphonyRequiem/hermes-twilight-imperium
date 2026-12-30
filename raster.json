@@ -1,0 +1,802 @@
+[
+ {
+  "source_id": "tt_Textures_card_action_base_base.face.0.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/action/base/base.face.0.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "771f877ebc9d00c08a2c92f87e389d6b803094af7431eed77ccaf7dd580f63cd",
+  "size": 2415427
+ },
+ {
+  "source_id": "tt_Textures_card_action_base_base.face.1.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/action/base/base.face.1.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "8bb2d31314955281e21440a5f1cea82dfb6486c59cf110bfcda265e458b7b864",
+  "size": 2370888
+ },
+ {
+  "source_id": "tt_Textures_card_action_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/action/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "25b7db5f6d11df933d1e86b17f294b678322b04cf150b2452a85f6fed839e090",
+  "size": 1320270
+ },
+ {
+  "source_id": "tt_Textures_card_action_codex-ordinian_codex-ordinian.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/action/codex-ordinian/codex-ordinian.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "7069e1ff0f2031875b198b96ce2ef1cf6b3f8d296972b1c3122fd95ded82d3aa",
+  "size": 1284422
+ },
+ {
+  "source_id": "tt_Textures_card_action_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/action/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "4028efa39b46b0f5df86364c4a0992d0d8dd5116c19cd6fdcaaa59286a59acd7",
+  "size": 3183959
+ },
+ {
+  "source_id": "tt_Textures_card_agenda_base_base.face.1.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/agenda/base/base.face.1.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "5c351b0d78af9659e3c5739bcfcd274b12adbfafd249401f275e7cbf46a4008f",
+  "size": 576626
+ },
+ {
+  "source_id": "tt_Textures_card_agenda_base_base.face.0.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/agenda/base/base.face.0.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "478e456cd850176d973d5bce4508594af6bbcb0ebc687cd8f279bcffc6c7580d",
+  "size": 2240926
+ },
+ {
+  "source_id": "tt_Textures_card_agenda_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/agenda/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "9456ced29fe83a361dd01f42df4beb4c352dd9830cac08963b32ea7e38ea1078",
+  "size": 783823
+ },
+ {
+  "source_id": "tt_Textures_card_alliance_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/alliance/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "d1efd754b8ec825c16866886e117e24397d88200544ce477da51a905b595267a",
+  "size": 293577
+ },
+ {
+  "source_id": "tt_Textures_card_alliance_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/alliance/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "4cd68dec9c1471030bf91bee694aeac157f68f6f94a7152c450f55510dbbba86",
+  "size": 1573362
+ },
+ {
+  "source_id": "tt_Textures_card_alliance_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/alliance/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "155d675e1f060b06ba88d1bcb2c3ca6edbfb5127cc1d33f608993aa00f398940",
+  "size": 3203349
+ },
+ {
+  "source_id": "tt_Textures_card_deepwrought-ocean_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/deepwrought-ocean/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "7bf21c9c09df6e4ed0eaecd03a4710dd6c5ebcccb7c86d107ead4fcf104a9016",
+  "size": 3307803
+ },
+ {
+  "source_id": "tt_Textures_card_breakthrough_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/breakthrough/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "9466ebe8675851dcf3ab0a937d60d26efad4b4143bdc8e10e0b20e5b59241bad",
+  "size": 7191184
+ },
+ {
+  "source_id": "tt_Textures_card_event_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/event/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "11df11761436d31ee1c8d6a99d09b24f654ea5302cc9c3ecb6050f4d6ef1cae1",
+  "size": 864960
+ },
+ {
+  "source_id": "tt_Textures_card_exploration_frontier_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/exploration/frontier/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "8541efec78d685df689a161c9af08cb9a82d14c2ca36efa6c63a763a45415891",
+  "size": 236359
+ },
+ {
+  "source_id": "tt_Textures_card_exploration_cultural_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/exploration/cultural/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "e9a13632b099ea98d1cfa32d3cd1d3080c2a302fd13c84a0d4a46d9729914821",
+  "size": 1365301
+ },
+ {
+  "source_id": "tt_Textures_card_event_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/event/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "c77e80bfedb1b2749841b7ea7f68d6e6836102e35e9a394d0fe72feabc3c04f5",
+  "size": 19449251
+ },
+ {
+  "source_id": "tt_Textures_card_exploration_frontier_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/exploration/frontier/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "dd847442e55bfc5b9decac56a74c12bd4532c2d432ba7548319bebec0da08b98",
+  "size": 957048
+ },
+ {
+  "source_id": "tt_Textures_card_exploration_hazardous_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/exploration/hazardous/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "7baf2b83bb695b867533e8a1c86b31cf7e0e551e49dfd12401c78435a0cfa83a",
+  "size": 1375942
+ },
+ {
+  "source_id": "tt_Textures_card_exploration_industrial_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/exploration/industrial/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "1add08fd0429a4e83bb38daf135eab961fa896d4f0c532387405c14e95f807fa",
+  "size": 1373829
+ },
+ {
+  "source_id": "tt_Textures_card_faction-reference_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/faction-reference/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "08ca26e95f22b21dbceb7eb842a5536f174ab4bc6dbff548964279813b0559e9",
+  "size": 766593
+ },
+ {
+  "source_id": "tt_Textures_card_faction-reference_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/faction-reference/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "2eed8a063e11e925739017b4549c28cdbbc0da25b843acb86988b37d152b13ff",
+  "size": 2239812
+ },
+ {
+  "source_id": "tt_Textures_card_faction-reference_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/faction-reference/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "62ad072cd1f23471e918a0cc68f7e94f0e4d5bb02b29a582fd26cecb8bc63057",
+  "size": 928679
+ },
+ {
+  "source_id": "tt_Textures_card_faction-reference_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/faction-reference/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "4be7bec509db438be2f392f61c5dafe9c17d08f468fb28450e951458126cb31e",
+  "size": 6774586
+ },
+ {
+  "source_id": "tt_Textures_card_firmament-plot_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/firmament-plot/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "43433eb2793934d05ec23b457265936a044245407541c8cc1dd8835a2ede839f",
+  "size": 1387010
+ },
+ {
+  "source_id": "tt_Textures_card_leader-jolnar_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/leader-jolnar/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "5aed3e7160244dfc11b9b4aa5ec79d0ae79ff6f6ff22b0b4f4fb617419cf8406",
+  "size": 617215
+ },
+ {
+  "source_id": "tt_Textures_card_leader_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/leader/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "15fa463e7bb5fa3e99c6139f0c03e7d11a758edfaee23ef5c713bc3f687e99d5",
+  "size": 278142
+ },
+ {
+  "source_id": "tt_Textures_card_leader_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/leader/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "adfe91424502ccb86e80b1bb19d9ae2152a940e0b0ac9323c310fe378ca58ded",
+  "size": 1061350
+ },
+ {
+  "source_id": "tt_Textures_card_leader_pok_pok.face.0.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/leader/pok/pok.face.0.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "e891a5e57d7968c8d1923c81548bbb93b93c395a30574956779f394a5fca3c7f",
+  "size": 2998146
+ },
+ {
+  "source_id": "tt_Textures_card_leader_pok_pok.face.2.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/leader/pok/pok.face.2.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "3c23ad947b587e9b129582ffad3f1d22ec847aea2c02e983530a444074a46abe",
+  "size": 1371084
+ },
+ {
+  "source_id": "tt_Textures_card_leader_pok_pok.face.1.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/leader/pok/pok.face.1.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "b26240d3f1a1e6217b8c89b85e5b8d0059acacd60fc45b5990aed05585c8f502",
+  "size": 3080074
+ },
+ {
+  "source_id": "tt_Textures_card_legendary-planet_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/legendary-planet/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "6709512dae492576adf524de151800e054e649ed4c263f78d2059915e751f0c2",
+  "size": 75714
+ },
+ {
+  "source_id": "tt_Textures_card_legendary-planet_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/legendary-planet/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "a40c41e05237fdd08eb5b9e4f4e1d02b0fece0e7d6be5486ee162b8c2e1ddbc3",
+  "size": 85822
+ },
+ {
+  "source_id": "tt_Textures_card_leader_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/leader/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "444d1c6153a994c6e1f758f080c22e33f718fa5c2a320c00e6bc22d1c88ff2c7",
+  "size": 12481860
+ },
+ {
+  "source_id": "tt_Textures_card_legendary-planet_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/legendary-planet/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "2d195169b5cf1eac2a6c649f06b321e96e47da8d97244b07b1920481e89fa40a",
+  "size": 271889
+ },
+ {
+  "source_id": "tt_Textures_card_objective_public-1_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/public-1/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "9401f82396f7712d5000b073109a66bddd08f15b305620b388c660f143e17a16",
+  "size": 491411
+ },
+ {
+  "source_id": "tt_Textures_card_objective_public-1_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/public-1/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "4cae08e3133f499ba73c08247cdd09df38666c28d77acc02494771884726983a",
+  "size": 48466
+ },
+ {
+  "source_id": "tt_Textures_card_legendary-planet_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/legendary-planet/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "4f24fc28384c1cfeb8193580f9fc511d40a155d1808222b53741fec19815ba57",
+  "size": 7397568
+ },
+ {
+  "source_id": "tt_Textures_card_objective_public-1_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/public-1/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "52ce7f519de32d9d49542fc88dddf28f6fa159f9d0a74a07225e1fd22339417f",
+  "size": 513010
+ },
+ {
+  "source_id": "tt_Textures_card_objective_public-2_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/public-2/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "9285ec976106be32fac08debcd279d40fa89af01f130e91e198b85c27db571b6",
+  "size": 478054
+ },
+ {
+  "source_id": "tt_Textures_card_objective_public-2_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/public-2/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "3228e345bce96912164945efeda5a542e5fb081083387e8f3e833495de9407dc",
+  "size": 39037
+ },
+ {
+  "source_id": "tt_Textures_card_objective_public-2_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/public-2/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "86e7eaed2ec756346a6d82bded8e920c045cf8c8a361f3e877b32c762f765e8d",
+  "size": 524098
+ },
+ {
+  "source_id": "tt_Textures_card_objective_secret_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/secret/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "af61550ba776ffc1e120d238f37803b5172dbea363d1a2e8926b2d26f48e17a9",
+  "size": 148075
+ },
+ {
+  "source_id": "tt_Textures_card_objective_secret_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/secret/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "4c5a741cf0a3f14fbe766f7d8af30c59844cf0897ff4f1852d7b0cd656c1470b",
+  "size": 923586
+ },
+ {
+  "source_id": "tt_Textures_card_other_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/other/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "f2a139ef641f853d934c4b93b4af7622558289a6c42437679836c09840f68c3f",
+  "size": 60238
+ },
+ {
+  "source_id": "tt_Textures_card_objective_secret_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/objective/secret/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "99ca33b0ef8e22bb1123af21b59b0630cfad46fa78ed5f9b6c2314bebfa7d63e",
+  "size": 888748
+ },
+ {
+  "source_id": "tt_Textures_card_planet_base_base.face.0.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/planet/base/base.face.0.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "5a89e5c80635717e7eac32f5c643593f8522c0edd464e566b5bbd464b8264a95",
+  "size": 2631212
+ },
+ {
+  "source_id": "tt_Textures_card_planet_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/planet/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "1f8e8876dad0f44da60e7578fc8e4bd8f68aa7116235beddc494e2d02bdbc985",
+  "size": 86700
+ },
+ {
+  "source_id": "tt_Textures_card_planet_base_base.face.1.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/planet/base/base.face.1.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "1fb919d76cf64b34358111bdf3eaab0ce60156a90576fd6e3e4d76b9ff690281",
+  "size": 1235301
+ },
+ {
+  "source_id": "tt_Textures_card_planet_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/planet/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "4fadd6fa7ab83ee751972e32a51eabcdefa41c205fa3dcf43bc4ca792c34d3b3",
+  "size": 85468
+ },
+ {
+  "source_id": "tt_Textures_card_planet_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/planet/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "95a688f553e124f91f0cbd5b64bdb946784b8ad416669f87e371762e85318f88",
+  "size": 3167983
+ },
+ {
+  "source_id": "tt_Textures_card_planet_thunders-edge_thunders-edge.face.1.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/planet/thunders-edge/thunders-edge.face.1.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "39b9c014220733d193b10f3404dafcba5106cb64ad2e8520eabf81092945aa1f",
+  "size": 2079791
+ },
+ {
+  "source_id": "tt_Textures_card_promissory_base_base.face.1.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/promissory/base/base.face.1.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "a464e509f0792304f15e9f0b673d56f50e6ca90b3543194da5bbea5316436159",
+  "size": 521227
+ },
+ {
+  "source_id": "tt_Textures_card_promissory_base_base.face.0.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/promissory/base/base.face.0.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "83717762cc9757427e9e25e9b0fd190e91888700aee5699e5e502494d426d93b",
+  "size": 2573681
+ },
+ {
+  "source_id": "tt_Textures_card_promissory_codex-ordinian_codex-ordinian.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/promissory/codex-ordinian/codex-ordinian.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "4300ec57a81a06526c95be9ab08d28ee9500d375a341ad14ff5460bc2465d95e",
+  "size": 318901
+ },
+ {
+  "source_id": "tt_Textures_card_promissory_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/promissory/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "a7629cf625af909950217cbf2b56faddb7212bf52bc6bde837af59046cbc7215",
+  "size": 56868
+ },
+ {
+  "source_id": "tt_Textures_card_planet_thunders-edge_thunders-edge.face.0.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/planet/thunders-edge/thunders-edge.face.0.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "77c961b222ef79864b06ec2fec2879c1000dce93b877056cfe44c59cf603d2c1",
+  "size": 27756838
+ },
+ {
+  "source_id": "tt_Textures_card_promissory_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/promissory/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "e9a98744f6cca61b3ec983320e84a50eaa9b06db20e57ef6513541993d91711e",
+  "size": 1142434
+ },
+ {
+  "source_id": "tt_Textures_card_promissory_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/promissory/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "c296b4ab57b31967766312301f0a770456c7bedb01490f1533f008103249bf0f",
+  "size": 2693523
+ },
+ {
+  "source_id": "tt_Textures_card_relic_codex-affinity_codex-affinity.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/relic/codex-affinity/codex-affinity.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "868b16d5a4fddd072ec51cf426c5703eebbbb636933865a38a6a7334a9ae3fed",
+  "size": 217507
+ },
+ {
+  "source_id": "tt_Textures_card_relic_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/relic/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "c89f79ff5e04313361958c388a7ac299ba6728e638294538886e425b3bf2e590",
+  "size": 205231
+ },
+ {
+  "source_id": "tt_Textures_card_relic_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/relic/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "7155b3f38d096b54e891a0dccc22092aab08d04d29321d06f18967623e4c2c12",
+  "size": 827514
+ },
+ {
+  "source_id": "tt_Textures_card_relic_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/relic/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "203491de42cc7654ee58b177f02fd282e1c0ef9240428a895c1bef003c57caaf",
+  "size": 1844210
+ },
+ {
+  "source_id": "tt_Textures_card_technology.green_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology.green/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "2483f80712fe82006b3691921bf9b04291ef48c64a4e1518d2c747cf78bceda1",
+  "size": 483524
+ },
+ {
+  "source_id": "tt_Textures_card_technology.yellow_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology.yellow/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "ca03dbb7adca55c9f0a6204d67524be5eec4c16878eddc40cb3e5c9fec25cf80",
+  "size": 443065
+ },
+ {
+  "source_id": "tt_Textures_card_technology_blue_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/blue/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "ce23c213d0ea4244477a5506832c40e340fb162f791c7a05af24d0ce34117683",
+  "size": 548785
+ },
+ {
+  "source_id": "tt_Textures_card_technology_blue_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/blue/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "d862150653ded25a3965060aece3947ce5a5b7b3f7133c9f14e530e657bc66a1",
+  "size": 195635
+ },
+ {
+  "source_id": "tt_Textures_card_technology_blue_codex-ordinian_codex-ordinian.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/blue/codex-ordinian/codex-ordinian.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "70f7316dfc50ce226438e62db34d4b9f93d5d751e966564fac4ed8a3156e9938",
+  "size": 71552
+ },
+ {
+  "source_id": "tt_Textures_card_technology_green_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/green/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "3f4af2dd0a8024068a57b120c2614da21d53c6b685ad76f3b00a7bce1f14fc14",
+  "size": 62567
+ },
+ {
+  "source_id": "tt_Textures_card_technology_green_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/green/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "c2b415fd2f20a9376342d01885f6c6ec692b92417eec29573f241aeac4088ba7",
+  "size": 713667
+ },
+ {
+  "source_id": "tt_Textures_card_technology_green_codex-ordinian_codex-ordinian.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/green/codex-ordinian/codex-ordinian.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "9e707df9bdedd5084f41941c9e38a474364a9a9db46700e6896e7bb9b8e28a17",
+  "size": 135618
+ },
+ {
+  "source_id": "tt_Textures_card_technology_green_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/green/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "aa09669af84af632750c15dccd683e554f34aa0b4c7f1c62c8a238470b371cb3",
+  "size": 321911
+ },
+ {
+  "source_id": "tt_Textures_card_technology_none_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/none/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "a66ff5a224e42d454a3a8c3c3fb640b080496c139bb460206381a2f758b80185",
+  "size": 186209
+ },
+ {
+  "source_id": "tt_Textures_card_technology_red_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/red/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "d07cf5657664987a5bf6e2b8b4c12f2f481f649372d8517997a014ad2a1cb9c6",
+  "size": 532592
+ },
+ {
+  "source_id": "tt_Textures_card_technology_red_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/red/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "3d81c5900de13f8e61f1da6570433dc64641ce9d70728f661cc37a1accb626e6",
+  "size": 156844
+ },
+ {
+  "source_id": "tt_Textures_card_technology_red_codex-ordinian_codex-ordinian.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/red/codex-ordinian/codex-ordinian.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "681a6a023aa0df2ac53a927f16ea8171725f33d916e96a4d8b30e139b3ef6118",
+  "size": 125810
+ },
+ {
+  "source_id": "tt_Textures_card_technology_red_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/red/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "9c087481d5f7f54fb86dabf1832964cd839def9487b90e34c25b9fd3e2063722",
+  "size": 282828
+ },
+ {
+  "source_id": "tt_Textures_card_technology_thunders-edge_thunders-edge.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/thunders-edge/thunders-edge.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "b57f459a2ce1a76ee7b356f04a11d7a2e82d2fa45e6b796b71fffa97636e227a",
+  "size": 5004068
+ },
+ {
+  "source_id": "tt_Textures_card_technology_unit-upgrade_codex-ordinian_codex-ordinian.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/unit-upgrade/codex-ordinian/codex-ordinian.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "ab4ca2510a22729ff0b92f837a6ffd5c9676d91d437e527ae2da3877afcd0817",
+  "size": 70571
+ },
+ {
+  "source_id": "tt_Textures_card_technology_unit-upgrade_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/unit-upgrade/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "efa88d3859ba243f1160ff457bad127095dd1baf57649027e7e9af5870f6245b",
+  "size": 1245872
+ },
+ {
+  "source_id": "tt_Textures_card_technology_unit-upgrade_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/unit-upgrade/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "6acbdd4c1394600597d19bda2af2a814275176b7501e96d3cf5d0763677e5a63",
+  "size": 482842
+ },
+ {
+  "source_id": "tt_Textures_card_technology_yellow_base_base.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/yellow/base/base.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "11259cac1ca138bf71be65c7081746dda42929334f4c2509da01a13142f2cc5f",
+  "size": 910779
+ },
+ {
+  "source_id": "tt_Textures_card_technology_yellow_codex-liberation_codex-liberation.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/yellow/codex-liberation/codex-liberation.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "9a7173a940d9e7f1f0f08febbef985c16bb5a7ba3df3dc5deaa77af16fd77123",
+  "size": 57520
+ },
+ {
+  "source_id": "tt_Textures_card_technology_yellow_codex-ordinian_codex-ordinian.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/yellow/codex-ordinian/codex-ordinian.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "758f696f9ca577fccdcb954df41ef77419236208023c03939578d59115aa4fb4",
+  "size": 64710
+ },
+ {
+  "source_id": "tt_Textures_card_technology_yellow_codex-vigil_codex-vigil.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/yellow/codex-vigil/codex-vigil.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "f6ece4ed9e59c83e7d85338b9836519b69a3e04723c9981fda42d4b4faaa7ed9",
+  "size": 224011
+ },
+ {
+  "source_id": "tt_Textures_card_technology_yellow_pok_pok.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/technology/yellow/pok/pok.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "c9e43368f89b153d2c7155c9122008e88242e343195a98158b76f6d65cb89dbe",
+  "size": 259037
+ },
+ {
+  "source_id": "tt_Textures_card_tf-ability_twilights-fall_twilights-fall.face.1.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-ability/twilights-fall/twilights-fall.face.1.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "d9d80102eecfe305e4ed2c71fa625c80e1c9548b034581ed155ac81f4832d637",
+  "size": 5472329
+ },
+ {
+  "source_id": "tt_Textures_card_tf-ability_twilights-fall_twilights-fall.face.0.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-ability/twilights-fall/twilights-fall.face.0.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "d73f63667a7ede10191320e735b4bd9e49cac43c82745bc76384ada4e1225d2e",
+  "size": 5558547
+ },
+ {
+  "source_id": "tt_Textures_card_tf-ability_twilights-fall_twilights-fall.face.2.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-ability/twilights-fall/twilights-fall.face.2.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "2e600c4b92947784789c8b28e2f384b001ebbc3f18c90792aabd43c46d3e4d5e",
+  "size": 852801
+ },
+ {
+  "source_id": "tt_Textures_card_tf-action_twilights-fall_twilights-fall.face.1.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-action/twilights-fall/twilights-fall.face.1.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "e5133b14fe1043b1741446f3ea30a1ef4df1efeabd8d0801cc3ad989f8ec8171",
+  "size": 1597112
+ },
+ {
+  "source_id": "tt_Textures_card_tf-echo_twilights-fall_twilights-fall.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-echo/twilights-fall/twilights-fall.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "1de15a92a31c3fbeae3b3df4f915b86b56c0980a3636d5fc6e05396ea702dee6",
+  "size": 678626
+ },
+ {
+  "source_id": "tt_Textures_card_tf-action_twilights-fall_twilights-fall.face.0.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-action/twilights-fall/twilights-fall.face.0.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "f2e4fc7c172435ef3eec32f0e959681b7a149bda3b06b6e199a9ab3018919600",
+  "size": 4634218
+ },
+ {
+  "source_id": "tt_Textures_card_tf-faction-tech_twilights-fall_twilights-fall.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-faction-tech/twilights-fall/twilights-fall.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "58b5048b3912c9e4e561710bdedc0f02d562881842a6dc32b9a33f4d034cd6d4",
+  "size": 1706706
+ },
+ {
+  "source_id": "tt_Textures_card_tf-edict_twilights-fall_twilights-fall.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-edict/twilights-fall/twilights-fall.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "d77254b565947505eaaa9107554528d7e281b3c5061a1df139b1e2ea6c03a385",
+  "size": 1606432
+ },
+ {
+  "source_id": "tt_Textures_card_tf-genome_twilights-fall_twilights-fall.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-genome/twilights-fall/twilights-fall.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "57ee24a21f3811ee821dd2b0b4cfa8b5ea4e8676d141b002705c258b80ede535",
+  "size": 12269929
+ },
+ {
+  "source_id": "tt_Textures_card_tf-paradigm_twilights-fall_twilights-fall.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-paradigm/twilights-fall/twilights-fall.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "db843656dad771c96f27950e80642331e3dd7d9903acd4f7756afc83444093a8",
+  "size": 8142182
+ },
+ {
+  "source_id": "tt_Textures_card_tf-unit-upgrade_twilights-fall_twilights-fall.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/card/tf-unit-upgrade/twilights-fall/twilights-fall.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "9972906c71611a6e06b1d8580f1f04ec87dc5a3339624a12313220c76d40512a",
+  "size": 8408334
+ },
+ {
+  "source_id": "tt_Textures_neutral-ref.face.jpg",
+  "url": "https://raw.githubusercontent.com/darrellanderson/TI4-TTPG-TS/07b62e7e782ab1eb2530ccb313e05984da79bd25/assets/Textures/neutral-ref.face.jpg",
+  "version": "07b62e7e782ab1eb2530ccb313e05984da79bd25",
+  "authority": "community TTPG model",
+  "sha256": "ceda1647bb882afa6c265c60da087bff10c3bdf6775bb6392d5514a8b24b6713",
+  "size": 258151
+ },
+ {
+  "source_id": "alternate-diplomacy.png",
+  "url": "https://cdn.svc.asmodee.net/production-fantasyflightgames/uploads/2026/08/ti4_revised_diplomacy.png",
+  "version": "ti4_revised_diplomacy.png @ d60003e4d50a",
+  "authority": "publisher",
+  "sha256": "d60003e4d50abbfba9f04eb1f161cd7fa30efa43d41ab053d6a7c5455f71e20f",
+  "size": 265460
+ },
+ {
+  "source_id": "eng.traineddata",
+  "url": "https://raw.githubusercontent.com/tesseract-ocr/tessdata/ced78752cc61322fb554c280d13360b35b8684e4/eng.traineddata",
+  "authority": "Tesseract OCR language data",
+  "version": "ced78752cc61322fb554c280d13360b35b8684e4",
+  "sha256": "daa0c97d651c19fba3b25e81317cd697e9908c8208090c94c3905381c23fc047",
+  "size": 23466654
+ }
+]

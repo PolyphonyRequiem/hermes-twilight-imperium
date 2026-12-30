@@ -1,0 +1,6 @@
+name: ti4
+version: 1.0.0
+description: Offline Twilight Imperium Fourth Edition citation lookup
+provides_tools:
+  - ti4_search
+  - ti4_evidence
